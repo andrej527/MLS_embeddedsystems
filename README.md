@@ -1,5 +1,7 @@
 # Mona Lisa’s Senses
 
+## Team-based university project focused on embedded systems development.
+
 ## Project Overview
 
 **MLS (Mona Lisa’s Senses)** is an embedded monitoring and security system based on the microcontroller ESP32-C6 DevKitC-1.
@@ -13,14 +15,17 @@ The project focuses on:
 
 The system is designed to be extendable, maintainable, and suitable for further features such as data logging or network communication.
 
+## Technologies Used
+
+- ESP32 microcontroller
+- FreeRTOS operating system kernel
+- PlatformIO
+- itemis CREATE (state machine modeling)
+- C/ (C++) Programming language
+
 ## Repository Structure – Where to Find What
 
-```
-├── Milestones/                         # Old submissions
-│   ├── Milestone_1/                 
-│   ├── Milestone_2/               
-│   ├── Milestone_3/                    
-│   └── Milestone_4/               
+```              
 ├── Final_Submission
 │   ├── Documents
 │   │   ├── circuit_image.png           # Circuit diagram
@@ -33,16 +38,6 @@ The system is designed to be extendable, maintainable, and suitable for further 
 └── README.md                           # Project overview and user instructions
 
 ```
-
-## Diagrams
-**Context Diagram**
-![Context Diagram](Context_diagram.jpg)
-
-**Block Diagram**
-![Block Diagram](Block_diagram.png)
-
-**Organigram**
-![Organigram](Organigram.png)
 ## User Instructions
 
 ### Hardware Setup
