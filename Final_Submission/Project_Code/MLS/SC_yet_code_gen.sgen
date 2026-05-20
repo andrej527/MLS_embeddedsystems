@@ -1,0 +1,15 @@
+GeneratorModel for create::c::yet {
+
+	const PROJECT : string = "MLS"
+
+	const FOLDER : string = "src/src-gen"
+
+	statechart Statechart_MLS {
+
+		feature Outlet {
+			targetProject = PROJECT
+			targetFolder = FOLDER
+			libraryTargetFolder = "src/base"
+		}
+	}
+}

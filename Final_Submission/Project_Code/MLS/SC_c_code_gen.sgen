@@ -1,0 +1,24 @@
+GeneratorModel for create::c {
+
+	const PROJECT : string = "MLS"
+
+	const FOLDER : string = "src/src-gen"
+
+	statechart Statechart_MLS {
+
+		feature Outlet {
+			targetProject = PROJECT
+			targetFolder = FOLDER
+			libraryTargetFolder = "src/base"
+		}
+		feature Tracing {
+			enterState = false
+			exitState = false
+			generic = true
+		}
+		
+		feature GeneralFeatures {
+			timerService = true
+		}
+	}
+}
